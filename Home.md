@@ -1,8 +1,6 @@
-# Welcome to my wiki!
+# Wiki about automatic tests
 
-### I'm WOMAN, Brazilian, Computer Scientist and Test Analyst. 
-
- I'll save my projects (in C#, Java, others languages) here.
+ I'll save my tests projects (in Selenium from C#, Java, others languages) here.
  
  Over time, i'll update this wiki with more information.
 
